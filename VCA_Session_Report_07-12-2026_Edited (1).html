@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en-US" class="transparentSkybridgeBackground desktopSkybridge light" data-theme="light" style="color-scheme: light; --safe-area-inset-top: 0px; --safe-area-inset-bottom: 0px; --safe-area-inset-left: 0px; --safe-area-inset-right: 0px;"><head><style>@layer sandbox-defaults{html,body,#root{margin:0;padding:0}}</style>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>VCA Session Report | 7/12/2026</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:#222;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:850px;margin:auto;padding:48px 36px 36px}h1,h2,h3,h4,p,ul,ol{font-size:inherit;line-height:inherit;letter-spacing:normal}h1,h2,h3,h4{font-weight:650;margin:0 0 10px}h1{margin-bottom:4px}p{margin:0 0 12px}ul,ol{margin:6px 0 14px;padding-left:24px}li{padding-left:2px;margin:3px 0}a{color:inherit;text-underline-offset:3px}a:focus-visible{outline:2px solid #333;outline-offset:3px}header{padding-bottom:18px;border-bottom:1px solid #cfcfcf}header p{margin:0}nav{margin-top:18px;display:flex;flex-wrap:wrap;gap:6px 20px}section{padding:24px 0 12px;border-bottom:1px solid #d8d8d8;scroll-margin-top:12px}article{margin:18px 0}article:last-child{margin-bottom:0}.note{border-left:2px solid #aaa;padding-left:15px;margin:17px 0}.note p:last-child{margin-bottom:0}.meta{color:#555}footer{padding-top:22px;display:flex;justify-content:space-between;gap:12px}strong{font-weight:650}@media(max-width:600px){main{padding:26px 20px}nav{gap:5px 16px}footer{display:block}}@media print{main{max-width:none;padding:0}nav,footer a{display:none}section{break-inside:auto}h2,h3{break-after:avoid}body{font-size:11pt}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Explanatory graphics only; uniform text scale, monochrome palette. */
+figure{margin:16px 0 20px}figcaption{margin-top:8px;color:#555;font-size:inherit}
+.diagram-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:stretch}
+.diagram-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.diagram-cell{border:1px solid #c8c8c8;padding:14px;min-width:0;background:white;margin:0}
+.diagram-cell h3{margin:0 0 8px}.diagram-cell p:last-child,.diagram-cell ul:last-child{margin-bottom:0}
+.symbol{width:25px;height:25px;display:block;margin-bottom:9px}.symbol svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.supplier-dots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;max-width:520px;margin:12px 0}.supplier-dots span{border:1px solid #bdbdbd;text-align:center;padding:6px 0;font-variant-numeric:tabular-nums}
+.scenario-values{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap}.scenario-values span:not(.arrow-text){border:1px solid #c8c8c8;padding:8px 16px;font-weight:650}.scenario-values .arrow-text{font-weight:400}
+.step{border:1px solid #bbb;padding:10px;background:#f7f7f7}.step p{margin:4px 0 0}.step .tag{font-weight:400;color:#555}.step strong{display:block}.arrow{display:flex;justify-content:center;padding:6px}.arrow svg{width:16px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.criteria .diagram-cell{display:flex;flex-direction:column;gap:4px}.criteria .diagram-cell h3{margin:0}.criteria .diagram-cell p{margin:0}.criteria .num{color:#555}
+@media(max-width:680px){.diagram-grid{grid-template-columns:1fr}.diagram-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.diagram-grid.two{grid-template-columns:1fr}.supplier-dots{gap:3px}.supplier-dots span{padding:4px 0}}
+@media print{figure{break-inside:avoid}.diagram-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.diagram-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bakery-map{margin-top:12px}.bakery-rows{margin:12px 0}.bakery-row{display:grid;grid-template-columns:115px minmax(0,1fr);align-items:center;gap:12px;padding:7px 0;border-bottom:1px solid #ddd}.bakery-row:last-child{border-bottom:0}.bakery-row .supplier-dots{margin:0;max-width:none}.bakery-row .supplier-dots span{font-size:inherit}.bakery-map figcaption{margin-top:10px}@media(max-width:600px){.bakery-row{grid-template-columns:1fr;gap:4px}.bakery-row .supplier-dots{gap:3px}}
+.supplier-grade-table{overflow-x:auto;margin-top:12px}.supplier-grade-table table{border-collapse:collapse;width:100%;font:inherit;min-width:530px}.supplier-grade-table th,.supplier-grade-table td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid #d8d8d8;font:inherit}.supplier-grade-table th{font-weight:650;border-top:1px solid #aaa;border-bottom:1px solid #aaa}.supplier-grade-table th:nth-child(2),.supplier-grade-table td:nth-child(2){white-space:nowrap;font-weight:650}@media print{.supplier-grade-table table{min-width:0}.supplier-grade-table{overflow:visible}tr{break-inside:avoid}}
+.allocation-bar{height:22px;display:flex;gap:3px;margin:12px 0}.allocation-bar span{background:#777;border:1px solid #555;min-width:0}.allocation-bar.distributed span{background:#c6c6c6;border-color:#777}
+</style>
+<style>
+.reflection-prompt-table{width:100%;table-layout:fixed;min-width:0!important}
+.reflection-prompt-table th,.reflection-prompt-table td{font-size:inherit!important;line-height:1.55!important;white-space:normal!important;overflow-wrap:anywhere;vertical-align:top}
+.reflection-prompt-table td:nth-child(2){font-weight:400!important}
+.reflection-prompt-table th:first-child,.reflection-prompt-table td:first-child{width:25%}
+@media(max-width:600px){.reflection-prompt-table th,.reflection-prompt-table td{padding:9px 7px!important;font-size:15px!important}.reflection-prompt-table th:first-child,.reflection-prompt-table td:first-child{width:28%}}
+</style><style>html, body, #root {
+      margin-top: 0; margin-bottom: 0; padding-top: 0; padding-bottom: 0;
+      
+    }
+html,body,#root{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}html,body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Helvetica Neue,Arial,sans-serif!important}button,input,textarea,select{font-family:inherit}html{background-color:transparent}html.chatgptOled.dark,html.mobileSkybridge.dark{background-color:#000}@supports (font: -apple-system-body){html.mobileSkybridge{font:-apple-system-body}}html.desktopSkybridge.dark{background-color:#1e1e1e}html.transparentSkybridgeBackground,html.transparentSkybridgeBackground.dark{background-color:transparent}html.androidSkybridge,html.androidSkybridge body,html.androidSkybridge *{-webkit-tap-highlight-color:rgba(255,255,255,0)}html.androidSkybridge *::selection,html.androidSkybridge *::-moz-selection{background:#fff0;color:inherit}</style></head>
+<body id="top"><main>
+<header><h1>VCA Session Report</h1><p>7/12/2026 · Monday</p><p class="meta">Mentor: TY Leo &nbsp;|&nbsp; Prepared by: Ariel Goh</p>
+<p style="margin-top:14px">Thank you, Leo, for taking the time to share your experiences and perspectives with me. This report is a summary of what I took away from our session, together with my reflections and illustrative examples. I would be grateful for any corrections where my understanding may be incomplete.</p><nav aria-label="Report contents"><a href="#suppliers">Supplier management</a><a href="#negotiation">Negotiation</a><a href="#processes">Management processes</a><a href="#sme">SME pitfalls</a><a href="#service">Service provision</a><a href="#taiwan">Taiwan business case</a><a href="#leadership">Leadership</a><a href="#collective">Collective identity</a><a href="#workforce">Workforce scale</a><a href="#retail">Retail procurement</a><a href="#research">Consumer research</a><a href="#communication">Personal communication</a><a href="#mining">Mining case study</a><a href="#economy">Competition and the global economy</a><a href="#homework">Homework</a></nav></header>
+<section id="suppliers"><h2>01. Supplier management</h2>
+<p>Leo recommended maintaining at least six suppliers for each distinct part or component, reducing the quantity allocated to each individual supplier rather than concentrating the entire order with one supplier.</p><figure aria-label="Six suppliers for each component"><strong>At least six suppliers per distinct component</strong><div aria-hidden="true" class="supplier-dots"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span></div></figure>
+<p>We discussed the current environment as a buyer’s market, where buyers have greater bargaining power. Maintaining multiple supplier options enables buyers to make use of this bargaining power and reduces reliance on any one supplier.</p>
+<p>My understanding is that this approach provides alternative sources of supply, preserves flexibility when conditions change and strengthens the buyer’s negotiating position. Six suppliers was the approach discussed during our session.</p>
+<article><h3>Illustrative example — a bakery</h3><p>Suppose I operate a bakery. Rather than having six suppliers in total, I maintain a network of at least six suppliers for each distinct ingredient or input.</p>
+<figure aria-label="Bakery supplier diversification example" class="bakery-map"><strong>Bakery — supplier network for each ingredient</strong><div class="bakery-rows"><div class="bakery-row"><strong>Bread flour</strong><div aria-label="Six suppliers for bread flour" class="supplier-dots"><span>F1</span><span>F2</span><span>F3</span><span>F4</span><span>F5</span><span>F6</span></div></div><div class="bakery-row"><strong>Butter</strong><div aria-label="Six suppliers for butter" class="supplier-dots"><span>B1</span><span>B2</span><span>B3</span><span>B4</span><span>B5</span><span>B6</span></div></div><div class="bakery-row"><strong>Eggs</strong><div aria-label="Six suppliers for eggs" class="supplier-dots"><span>E1</span><span>E2</span><span>E3</span><span>E4</span><span>E5</span><span>E6</span></div></div><div class="bakery-row"><strong>Sugar</strong><div aria-label="Six suppliers for sugar" class="supplier-dots"><span>S1</span><span>S2</span><span>S3</span><span>S4</span><span>S5</span><span>S6</span></div></div><div class="bakery-row"><strong>Yeast</strong><div aria-label="Six suppliers for yeast" class="supplier-dots"><span>Y1</span><span>Y2</span><span>Y3</span><span>Y4</span><span>Y5</span><span>Y6</span></div></div></div><figcaption>Each code represents a hypothetical supplier within that ingredient category. The five categories give 30 supplier–ingredient relationships, not necessarily 30 separate companies.</figcaption></figure>
+<p>The network reduces dependence on any single supplier and allows comparison of price, quality and reliability.</p><figure aria-label="Illustrative comparison of concentrated and distributed orders"><strong>Example — allocating a 900 kg flour order</strong><div class="diagram-grid two" style="margin-top:10px"><div class="diagram-cell"><h3>Concentrated order</h3><div class="allocation-bar"><span style="flex:9"></span></div><p>1 supplier × 900 kg</p></div><div class="diagram-cell"><h3>Distributed order</h3><div class="allocation-bar distributed"><span style="flex:1"></span><span style="flex:1"></span><span style="flex:1"></span><span style="flex:1"></span><span style="flex:1"></span><span style="flex:1"></span></div><p>6 suppliers × 150 kg each</p></div></div><figcaption>Both arrangements provide 900 kg. I have used equal quantities for illustration.</figcaption></figure><div class="note"><h3>My reflection — the trade-off of supplier diversification</h3><p>If each supplier receives a smaller order, would the business lose volume discounts or become a lower-priority customer? Would the smaller orders weaken the supplier’s willingness to accommodate urgent requests or maintain a long-term relationship?</p><p>Leo’s reminder that “suppliers are not your friends” suggests that commercial decisions should be based on performance and business needs, rather than personal attachment. However, commercial relationships and volume discounts may sometimes still have economic value.</p><p>But then again, having thought about it further, I suppose that if the accounts work and both parties remain profitable, the smaller orders should not be an issue. I suppose I have been growing increasingly interested in the financial aspect of things, particularly in how it can help me make sense of the trade-offs involved in decisions like these.&nbsp;</p></div></article><article><h3>Supplier grading and performance management</h3><p>Leo also emphasised the importance of assigning each supplier a grade and revising it according to their performance. If a supplier misses a delivery deadline, fails to meet agreed standards or behaves unprofessionally, this should be recorded and reflected in their grade.</p><p>The grade helps inform future purchasing decisions, so that suppliers are assessed on their actual performance rather than personal relationships.</p><figure aria-label="Illustrative bakery flour supplier grading"><strong>Example — grading the six flour suppliers</strong><div class="supplier-grade-table"><table><thead><tr><th scope="col">Supplier</th><th scope="col">Grade</th><th scope="col">Performance record</th><th scope="col">Purchasing decision</th></tr></thead><tbody><tr><td>F1</td><td>A</td><td>Consistent quality and timely delivery</td><td>Preferred</td></tr><tr><td>F2</td><td>A</td><td>Reliable delivery and agreed pricing</td><td>Preferred</td></tr><tr><td>F3</td><td>B</td><td>One late delivery; resolved promptly</td><td>Retain and monitor</td></tr><tr><td>F4</td><td>A</td><td>Meets agreed specifications consistently</td><td>Preferred</td></tr><tr><td>F5</td><td>C</td><td>Repeated missed deadlines</td><td>Require improvement</td></tr><tr><td>F6</td><td>B</td><td>Occasional communication issues</td><td>Retain and monitor</td></tr></tbody></table></div><figcaption>Illustrative grading system: A — preferred; B — satisfactory with monitoring; C — improvement required; D — serious concern. Grades and supplier records are hypothetical, not a grading scale specified by Leo.</figcaption></figure><figure aria-label="Supplier performance review process"><div class="diagram-grid"><div class="diagram-cell"><h3>01. Record</h3><p>Document the incident, agreed terms, actual performance and supplier response.</p></div><div class="diagram-cell"><h3>02. Assess</h3><p>Review delivery, quality, pricing and professional conduct against consistent criteria.</p></div><div class="diagram-cell"><h3>03. Act</h3><p>Update the grade, request corrective action or shift future orders to qualified alternatives where appropriate.</p></div></div><figcaption>For example, F1 may move from A to B after a missed deadline, depending on the severity, cause and response. Repeated failures may justify a further downgrade; sustained improvement may justify restoring the grade.</figcaption></figure><p class="meta">The table, grading scale and review process are practical illustrations of the principle discussed, rather than a verbatim record of Leo’s grading methodology.</p></article></section>
+<section id="negotiation"><h2>02. Negotiation capabilities</h2>
+<p>Leo emphasised the importance of remaining composed during supplier negotiations, particularly when the terms of an arrangement change unexpectedly.</p>
+<h3>Example discussed</h3><figure aria-label="Order quantity reduced from 10,000 to 5,000 units"><div class="scenario-values"><span>10,000 units</span><span aria-hidden="true" class="arrow-text">→</span><span>5,000 units</span></div></figure><p>How would I respond if a supplier reduced the quantity from 10,000 units to 5,000 units?</p>
+<h3>My reflection</h3><p>God, I would not know what to do in this scenario! I was told that sometimes, laying out consequences and actual (insider) benefits to the business for retention would work. But say; let's say; the buyer wants to be unreasonable.. I suppose the only approach would have been to diversify buyer stream, just as the buyer diversifies supply streams. Though, I would also understand that there will be internal costs to the team if the business decides to expand market share.</p>
+</section>
+<section id="processes"><h2>03. The three fundamental management processes</h2>
+<figure><div class="diagram-grid"><article class="diagram-cell"><div class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="M3 10h18M7 15h4m5 0h1"></path></svg></div><h3>1. Cost management</h3><p class="desc">Managing the flow of resources and money within the business.</p><ul class="items"><li>Logistics</li><li>Procurement</li><li>Purchasing</li><li>Payments</li><li>Receivables</li></ul></article><article class="diagram-cell"><div class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24"><rect height="5" rx="1.5" width="8" x="8" y="3"></rect><rect height="5" rx="1.5" width="8" x="2" y="16"></rect><rect height="5" rx="1.5" width="8" x="14" y="16"></rect><path d="M12 8v4m-6 4v-4h12v4"></path></svg></div><h3>2. Work process management</h3><p class="desc">Managing how work is carried out, with effectiveness taking priority over efficiency.</p><div class="step"><div class="tag">First priority</div><strong>Effectiveness</strong><div class="sub">Doing the right things.</div><p>Understand the market, establish demand and determine how the business can make money.</p></div><div aria-label="Then" class="arrow"><svg aria-hidden="true" viewBox="0 0 18 23"><path d="M9 2v17m-5-5 5 5 5-5"></path></svg></div><div class="step secondary"><div class="tag">Second priority</div><strong>Efficiency</strong><div class="sub">Doing things right.</div><p>Once the business is commercially viable, improve its processes to make them smoother and more efficient.</p></div></article><article class="diagram-cell"><div class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 3 7v5c0 4.5 4.1 7.5 9 9 4.9-1.5 9-4.5 9-9V7z"></path><path d="m8.5 12 2.5 2.5 4.5-5"></path></svg></div><h3>3. Management process</h3><p class="desc">Establishing the systems that guide and govern how people operate within the organisation.</p><ul class="items"><li>Policies</li><li>Enforcement</li><li>Reward systems</li></ul></article></div><figcaption><strong>Key principle:</strong> Establish what works before optimising how it works.</figcaption></figure></section>
+<section id="sme"><h2>04. Cost management pitfalls in Singapore SMEs</h2><p>Drawing on his experience with Singapore SMEs, Leo highlighted poor cost management as a challenge, particularly when personal relationships or informal access to business funds interfere with established financial processes.</p>
+<article><h3>4.1 Legacy behaviour and procurement decisions</h3><p>Owners may favour relatives, friends or close business associates when selecting suppliers instead of assessing suppliers on commercial merit. Price, quality and reliability may consequently receive less scrutiny, and supplier decisions may become harder to justify.</p></article>
+<article><h3>4.2 Financial discipline and accountability</h3><p>Leo explained how informal withdrawals from company accounts can make purchasing and payables difficult to account for. I understood this as a reminder of the importance of clear transaction records, proper authorisation and the separation of personal and business finances.</p></article>
+<div class="note"><h3>Practical implications — my interpretation</h3><p>Separate personal relationships from business decisions. Use objective supplier selection criteria, maintain proper purchase and payment records, and document and authorise owner withdrawals appropriately.</p></div></section>
+<section id="service"><h2>05. Service provision framework</h2>
+<p>We returned to the service provision framework, where Leo linked employment to the idea of “consuming skill”. We discussed the criteria consumers use to select a product, using Apple’s marketing strategy as an example.</p>
+<h3>Four criteria for selecting a product</h3>
+<figure aria-label="Four product selection criteria" class="criteria"><div class="diagram-grid two">
+<article class="diagram-cell"><span class="num">01</span><h3>Price</h3><p>A good price, provided the other qualities are met, can increase buyer interest.</p></article>
+<article class="diagram-cell"><span class="num">02</span><h3>Function</h3><p>The range of features and capabilities a product offers. Chinese smartphones were discussed as an example of products offering a variety of functions.</p></article>
+<article class="diagram-cell"><span class="num">03</span><h3>Quality</h3><p>The sustainability of the product over time, understood here as its durability and ability to continue serving its purpose.</p></article>
+<article class="diagram-cell"><span class="num">04</span><h3>Representation</h3><p>The status or image a consumer gains through association with a product or brand. Apple was discussed in this context.</p></article>
+</div></figure>
+<div class="note"><h3>Connection to employment — my interpretation</h3><p>Just as a consumer evaluates a product before purchasing it, I can evaluate a company before deciding to work for it. Rather than viewing myself solely as a provider of labour, I can also view myself as someone choosing among employment opportunities. I can assess what a company offers in exchange for my time, skills and effort.</p><div class="diagram-grid two"><article class="diagram-cell"><h3>Reliability</h3><p>Can I trust the company to honour its commitments, pay me on time and provide dependable working conditions?</p></article><article class="diagram-cell"><h3>Quality</h3><p>What is the quality of the working environment, management and opportunities for learning and development? What values and ideology does the company uphold, and how are these reflected in its practices?</p></article><article class="diagram-cell"><h3>Price</h3><p>Is the remuneration reasonable in relation to the time, skills, effort and responsibilities required of me?</p></article><article class="diagram-cell"><h3>Accountability</h3><p>Does the company take responsibility for its decisions and fulfil its obligations towards its employees?</p></article></div><p>Leo also briefly emphasised that a company’s ideology should be a key consideration when choosing an employer, alongside the other qualities discussed.</p></div><div class="note"><h3>My reflection — ideology, ethics and commercial realities</h3><p>Leo’s point about considering a company’s ideology prompted me to reflect on how I would assess it in practice. I find this difficult to assess in absolute terms. Are some moral and ethical principles universal, even if the way we apply them depends on our circumstances?</p><p>For example, if I live in an environment where consuming butchered meat is considered the moral norm and cultivated meat is not yet commercially viable, I may still have to support a conventional butchery despite preferring alternatives due to economic constraints. While one could argue that upholding higher ethical standards builds character, sacrificing economic viability may also mean compromising the welfare of those of my dependence. Would I necessarily be making the more ethical decision in doing so then? Perhaps it is better to exercise judgement according to the circumstances — to play it by ear — while retaining an awareness of my own ethical principles until I can find a more economically viable path forward.</p><figure aria-label="Ethical judgement in context"><div class="diagram-grid"><div class="diagram-cell"><h3>01. Principles</h3><p>What do I believe is right, and what are my ethical boundaries?</p></div><div class="diagram-cell"><h3>02. Circumstances</h3><p>What alternatives are economically and practically available to me?</p></div><div class="diagram-cell"><h3>03. Judgement</h3><p>How can I make a responsible decision within those constraints?</p></div></div></figure><p>This is also why I think information, communication and marketing are important. They can help people understand alternatives, shape consumer demand and potentially support the commercial viability of those alternatives. Information should be accurate and marketing should reflect the actual qualities of the product.</p><p>I do wish legislation could keep pace with marketing, and that the law itself were more accessible to ordinary people, both in terms of understanding their rights and being able to exercise them.</p><p class="meta">Personal reflection following the session. The cultivated-meat example is hypothetical; the diagram is an explanatory illustration, not a framework introduced by Leo.</p></div></section><section id="taiwan"><h2>06. Case study: Leo’s business venture in Taiwan</h2><p>Towards the end of the meeting, we returned to supplier management through a discussion of Leo’s current business venture in Taiwan.</p>
+<article><h3>6.1 Core engineering team</h3><p>A team of eight engineers helps ensure that the factory base runs smoothly.</p></article>
+<article><h3>6.2 High margins and incentive structures</h3><p>We discussed high margins and incentive structures for a smaller team, including how incentives could encourage performance and commercial growth.</p></article>
+<article><h3>6.3 Retaining and increasing orders</h3><p>We also discussed retaining and increasing orders in relation to performance indicators (KPIs) and the incentive structure for the team.</p></article>
+<article><h3>6.4 Remuneration and performance expectations</h3><p>Leo also brought up Oracle as an example of a technology company where high remuneration comes with particularly demanding KPIs.</p><div class="note"><h3>My reflection</h3><p>I was struck by the trade-off between high remuneration and the expectations that come with it. It made me wonder whether working conditions were more favourable in the past, or whether the nature of the trade-offs has simply changed over time.</p><p>I also found myself questioning whether competition is always necessary. Is there really not enough to go around, or could some of the pressures we experience be addressed through better cooperation and distribution of resources? I am still unsure how to reconcile these questions with the commercial realities that we discussed.</p></div></article>
+<article><h3>6.5 Outsourcing and operational flexibility</h3><p>Outsourcing many activities helps maintain flexibility when unexpected disruptions occur, such as the COVID-19 pandemic.</p></article></section>
+<section id="leadership"><h2>07. Leadership and leading by example</h2>
+<p>We also discussed leadership and the importance of leading by example.</p>
+<div class="note"><h3>My reflection</h3><p>I have a great deal of admiration for leaders who lead by example. Our discussion also made me reflect on the personal sacrifices and responsibilities that come with becoming that kind of leader.</p></div>
+</section>
+<section id="collective"><h2>08. Asian family identity and collective achievement</h2>
+<p>One story that stayed with me was Leo’s account of a Singaporean designer involved in Ericsson mobile phones who shared his remuneration, which I recall as 300 million, with colleagues who had contributed to his success. We discussed this in relation to Asian family identity, shared success and the role of collective commitment in company growth.</p>
+<div class="note"><h3>Public research and clarification</h3><p>In my follow-up reading, I came across Yeo Chung Sun of Lawton &amp; Yeo Design Associates as a possible match. DesignSingapore Council documents the Singapore firm’s work on the award-winning Ericsson GF788.&nbsp;</p><p><a href="https://designsingapore.org/stories/ericsson-gf788-flip-phone/">DesignSingapore Council — Ericsson GF788 flip phone</a> · <a href="https://justinzhuang.com/posts/the-it-revolution-powering-up-singapores-industrial-design/">Justin Zhuang — The IT Revolution: Powering Up Singapore’s Industrial Design</a></p></div></section>
+<section id="workforce"><h2>09. Workforce scale in different business environments</h2>
+<p>Leo also compared the perception of a substantial workforce in Singapore and Europe, citing 600 employees in Singapore and 50 employees in Europe as examples of what might be considered a large workforce in their respective business contexts.</p>
+<figure aria-label="Leo’s illustrative workforce comparison"><div class="diagram-grid two"><div class="diagram-cell"><h3>Singapore</h3><p><strong>600 employees</strong></p><div aria-hidden="true" class="allocation-bar"><span style="flex:1"></span></div></div><div class="diagram-cell"><h3>Europe</h3><p><strong>50 employees</strong></p><div aria-hidden="true" class="allocation-bar"><span style="flex:1;max-width:8.3333%"><br></span></div></div></div></figure>
+<div class="note"><h3>My reflection</h3><p>Having spent much of my working life in relatively junior and lower-paid roles, I find it difficult to be optimistic about how working conditions might improve for people in similar positions without meaningful changes in legislation. Given that lower-middle management typically have minimal interest in efficiency, but operational maintenance.</p></div></section>
+<section id="retail"><h2>10. Retail procurement — NTUC FairPrice</h2>
+<p>We also discussed how a retailer such as NTUC FairPrice can earn revenue from providing retail space to brands and suppliers, rather than relying solely on purchasing products and reselling them at a markup. I was quite surprised by this, as I had previously assumed that supermarkets purchased and owned all the products on their shelves.</p>
+<figure aria-label="Comparison of conventional purchasing and consignment with shelf-space fees"><div class="diagram-grid two"><div class="diagram-cell"><h3>Conventional purchasing (a model seen in traditional provisional shops)</h3><div class="step"><strong>Brand / supplier</strong>Sells stock to the retailer.</div><div aria-hidden="true" class="arrow">↓</div><div class="step"><strong>Supermarket/ provisional shops</strong>Purchases and owns the stock; earns a margin on resale.</div><div aria-hidden="true" class="arrow">↓</div><div class="step"><strong>Consumer</strong>Purchases the product.</div></div><div class="diagram-cell"><h3>Consignment and shelf-space arrangements</h3><div class="step"><strong>Brand / supplier</strong>Provides stock and may pay for display space.</div><div aria-hidden="true" class="arrow">↓</div><div class="step"><strong>Supermarket</strong>Provides access to customers; may earn fees or an agreed share of sales.</div><div aria-hidden="true" class="arrow">↓</div><div class="step"><strong>Consumer</strong>Purchases the product.</div></div></div><figcaption>Under consignment, the supplier retains ownership until sale. Shelf-space fees may also apply to conventional purchasing arrangements. These are illustrations of possible arrangements, not confirmed terms for every FairPrice product.</figcaption></figure>
+<div class="note"><h3>My reflection</h3><p>I was quite surprised to learn that a supermarket could generate revenue from the retail space itself without necessarily owning the products being sold. It made me wonder how established a brand has to be before it gains enough bargaining power to negotiate favourable terms with a retailer. Would a supermarket need certain brands as much as those brands need the supermarket? (Or on the opposite spectrum: how established a brand has to be to start having the bargaining power for the collection of consignment fees?)</p><p>It also made me think about Giant. As a consumer, I thought Giant offered much the same things as FairPrice and Sheng Siong. I am quite curious as to why it lost out to the other two, and how much of the difference lies in things that are not immediately visible to a customer.</p></div>
+<h3>Further reading — Giant</h3><p>I read that Giant closed 11 outlets in 2024 amid intensifying competition. DFI’s Singapore supermarket operations nevertheless returned to profitability that year. In March 2025, DFI announced the sale of its Singapore supermarket business, including Giant and Cold Storage, to Macrovalue for S$125 million, as it sought stronger growth opportunities elsewhere. This was a strategic exit by its former owner rather than the disappearance of Giant itself.</p>
+<p class="meta"><a href="https://www.ntu.edu.sg/business/news-events/news/story-detail/-smaller-grocery-chains-find-ways-to-stay-in-the-game">NTU — Smaller grocery chains find ways to stay in the game</a> (listing and display fees) · <a href="https://www.straitstimes.com/business/dfi-singapore-reshuffles-giant-cold-storage-supermarkets-as-competition-rises">The Straits Times — Giant, Cold Storage owner reshuffles supermarket deck as competition rises</a> · <a href="https://www.straitstimes.com/business/all-cold-storage-giant-outlets-in-spore-to-be-sold-to-malaysia-group-for-125m">The Straits Times — Sale of Giant and Cold Storage outlets</a> · <a href="https://www.channelnewsasia.com/singapore/cold-storage-giant-supermarkets-acquisition-macrovalue-5022476">CNA — Supermarkets in Singapore still profitable despite stiff competition</a>.</p>
+<article><h3>Further research — why did Giant lose ground?</h3>
+<p>DBS’s June 2025 research suggests that Giant’s smaller network weakened its purchasing leverage. Sheng Siong, meanwhile, benefited from neighbourhood locations, fresh produce, centralised distribution and restrained spending on online sales and loyalty schemes. DFI’s investment in digital services and advertising may have been harder to justify with its smaller local customer base. (My note: Which is interesting given how digital media is so ingrained in the Singaporean consumer's everyday routine. I would think an investment in digital media would increase Giant's visibility, hence sales)</p>
+<figure aria-label="Mainstream supermarket outlets — June 2025"><strong>Mainstream supermarket outlets — June 2025</strong><div style="margin-top:9px"><div style="display:flex;justify-content:space-between;gap:12px"><span>FairPrice and FairPrice Xtra</span><strong>125</strong></div><div style="height:18px;background:#eee;margin-top:3px"><div style="height:100%;width:100.000%;background:#777"></div></div></div><div style="margin-top:9px"><div style="display:flex;justify-content:space-between;gap:12px"><span>Sheng Siong</span><strong>77</strong></div><div style="height:18px;background:#eee;margin-top:3px"><div style="height:100%;width:61.600%;background:#777"></div></div></div><div style="margin-top:9px"><div style="display:flex;justify-content:space-between;gap:12px"><span>Giant</span><strong>40</strong></div><div style="height:18px;background:#eee;margin-top:3px"><div style="height:100%;width:32.000%;background:#777"></div></div></div><figcaption>Source: DBS Group Research, 10 June 2025. This is a historical comparison, not the current outlet count; FairPrice Finest is excluded.</figcaption></figure>
+<figure aria-label="Economies of scale"><strong>How scale can reinforce bargaining power</strong><div class="step" style="margin-top:10px;text-align:center">More outlets and customers</div><div class="arrow" aria-hidden="true">↓</div><div class="step" style="text-align:center">Larger purchasing volumes and greater appeal to suppliers</div><div class="arrow" aria-hidden="true">↓</div><div class="step" style="text-align:center">Potentially better purchasing terms and competitive prices</div><div class="arrow" aria-hidden="true">↓</div><div class="step" style="text-align:center">Potentially more customers and sales</div><figcaption>A possible reinforcing cycle; expansion also involves costs.</figcaption></figure>
+<figure aria-label="Operating profit margins — FY2024"><strong>Operating profit margins — FY2024</strong><div style="margin-top:9px"><div style="display:flex;justify-content:space-between;gap:12px"><span>Sheng Siong</span><strong>11.2%</strong></div><div style="height:18px;background:#eee;margin-top:3px"><div style="height:100%;width:93.333%;background:#777"></div></div></div><div style="margin-top:9px"><div style="display:flex;justify-content:space-between;gap:12px"><span>DFI Singapore Food (Giant and Cold Storage)</span><strong>1.8%</strong></div><div style="height:18px;background:#eee;margin-top:3px"><div style="height:100%;width:15.000%;background:#777"></div></div></div><div style="margin-top:9px"><div style="display:flex;justify-content:space-between;gap:12px"><span>FairPrice</span><strong>1.3%</strong></div><div style="height:18px;background:#eee;margin-top:3px"><div style="height:100%;width:10.833%;background:#777"></div></div></div><figcaption>Source: DBS Group Research, 10 June 2025, charts 2 and 8. Different business scopes and objectives limit direct comparisons.</figcaption></figure>
+<p>Operating margin describes how much operating profit a business makes from each dollar of revenue. For example, an 11.2% margin means $11.20 of operating profit for every $100 in sales. FairPrice’s lower margin should also be understood in the context of its co-operative mission and affordability objectives.</p>
+<p>There was a local example in Toa Payoh: Giant closed its Lorong 4 outlet on 15 September 2024. The Straits Times reported that a staff member attributed its difficulties to nearby FairPrice stores. This reminded me of Leo’s point about effectiveness before efficiency: location and customer demand matter alongside cost management.</p>
+<div class="note"><h3>My reflection</h3><p>I find it interesting that businesses offering much the same products can have such different financial outcomes. I am curious about how much of this comes down to procurement, location and cost management, rather than what I see as a consumer. It also makes me want to understand how a company decides whether it is worth continuing to compete in a particular market, even when it is still making a profit.</p></div>
+<p class="meta"><a href="https://www.dbsvickers.com/vickers/aics/templatedata/article/generic/data/en/GR/062025/250610_insights_modern_grocery_retail_supermarket_shake_up_or_savvy_break_up.xml">DBS — Modern Grocery Retail: Shake-up or savvy break-up?</a> · <a href="https://www.businesstimes.com.sg/companies-markets/dbs-raises-target-price-sheng-siong-steady-earnings-growth-margin-superiority">The Business Times — Sheng Siong’s earnings and margins</a> · <a href="https://www.straitstimes.com/singapore/consumer/giant-to-shut-its-toa-payoh-supermarket-on-sept-15-its-ninth-closure-this-year">The Straits Times — Giant’s Toa Payoh outlet closure</a>.</p>
+</article>
+</section>
+<section id="research"><h2>11. Consumer behaviour and third-party market research</h2>
+<p>Leo explained that businesses often obtain statistics and reports on consumer behaviour from third-party research companies, citing Nielsen as an example.</p>
+<p>For retail purchasing behaviour, NielsenIQ (NIQ) is a relevant provider. Its services include retail sales measurement, consumer purchasing panels and customised surveys, which help businesses understand what consumers buy, where they shop and how buying patterns change.</p>
+<figure aria-label="How third-party consumer research informs business decisions"><div class="diagram-grid"><div class="diagram-cell"><h3>Data collection</h3><p>Retail sales records, consumer panels and surveys.</p></div><div class="diagram-cell"><h3>Research and analysis</h3><p>Identify purchasing patterns, market trends and consumer preferences.</p></div><div class="diagram-cell"><h3>Business decisions</h3><p>Inform product selection, pricing, promotions and market strategy.</p></div></div><figcaption>Illustrative connection to effectiveness: understand consumer demand before committing resources or improving operational efficiency.</figcaption></figure>
+<div class="note"><h3>Example and further reading</h3><p>In September 2026, NIQ announced expanded Homescan consumer panel coverage in Singapore and Hong Kong. This combines information on household purchases with retail measurement. Some research summaries are publicly accessible, while detailed datasets and reports may require paid access.</p><p><a href="https://nielseniq.com/global/en/news-center/2026/niq-expands-shopper-intelligence-capabilities-in-singapore-and-hong-kong-through-enhanced-homescan-coverage/">NIQ — expanded shopper intelligence in Singapore and Hong Kong</a> · <a href="https://nielseniq.com/global/en/info/consumer-panel/">NIQ — consumer panels</a></p><p class="meta">The example and connection to effectiveness are additional research and interpretation, not a verbatim account of Leo’s teaching. Businesses may also use their own customer and sales data.</p></div></section>
+<section id="communication"><h2>12. Personal communication and emotional expression</h2>
+<p>Leo encouraged me to be more emotional in my writing and to avoid institutional phrasing when speaking to a boss in a meeting. I recall a framework along the lines of “I saw, I heard, I felt, therefore”.</p>
+<figure aria-label="Personal communication framework"><div class="diagram-grid two"><div class="diagram-cell"><h3>I saw — Observation</h3><p>What did I personally notice?</p></div><div class="diagram-cell"><h3>I heard — Information</h3><p>What did others communicate to me?</p></div><div class="diagram-cell"><h3>I felt — Personal response</h3><p>How did this affect me? What concerned or interested me?</p></div><div class="diagram-cell"><h3>Therefore — Reflection and suggestion</h3><p>What do I conclude or propose as a result?</p></div></div></figure>
+<article><h3>Concrete example — raising a supplier issue with my boss</h3><p>Suppose a supplier repeatedly delivers materials late, affecting the production team's ability to complete customer orders.</p><div class="diagram-grid two"><div class="diagram-cell"><h3>Institutional phrasing</h3><p>“Recurring delays in supplier fulfilment have resulted in operational inefficiencies. It would be advisable to reassess supplier performance and consider alternative procurement arrangements.”</p></div><div class="diagram-cell"><h3>Personal and professional phrasing</h3><p>“I noticed that our supplier has been delivering late quite frequently. When I spoke to the production team, they mentioned that they've been struggling to complete orders on time. I'm a little concerned that this might eventually affect our customers. I thought we could look at how much we're ordering from this supplier and whether we should redistribute some of our orders.”</p></div></div></article>
+<figure aria-label="Example mapped to the four prompts"><div class="supplier-grade-table"><table class="reflection-prompt-table" style="min-width:0"><thead><tr><th>Prompt</th><th>Example</th></tr></thead><tbody><tr><td>I saw</td><td>I noticed that our supplier has been delivering late.</td></tr><tr><td>I heard</td><td>The production team mentioned that they've been struggling to complete orders.</td></tr><tr><td>I felt</td><td>I'm concerned that this might eventually affect our customers.</td></tr><tr><td>Therefore</td><td>I thought we could redistribute some of our orders.</td></tr></tbody></table><br></div></figure>
+<div class="note"><h3>Related frameworks and further reading</h3><p>Gibbs' Reflective Cycle incorporates description, feelings, evaluation, analysis, conclusions and an action plan. The “What? So what? Now what?” model connects experience to interpretation and future action. Nonviolent Communication distinguishes observation, feelings, needs and requests.&nbsp;</p><p><a href="https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/gibbs-reflective-cycle">University of Edinburgh — Gibbs' Reflective Cycle</a> · <a href="https://reflection.ed.ac.uk/reflectors-toolkit/reflecting-on-experience/what-so-what-now-what">What? So what? Now what?</a> · <a href="https://thefearlessheart.org/nvc-reference-materials/basics-of-nonviolent-communication/">Basics of Nonviolent Communication</a></p></div>
+<p>The aim is to retain professional clarity while making my observations, feelings and reasoning visible. I do not need to use the four phrases literally or exaggerate my emotions.</p></section>
+<section id="mining"><h2>13. Mining industry — creativity in problem-solving</h2>
+<p>Leo shared examples from his 15 years in the mining industry, illustrating how problems arising from regulatory constraints, manpower, security and rehabilitation costs could be approached creatively rather than relying solely on historical precedents.</p>
+<article><h3>Environmental management and neighbouring farmland</h3><p>Leo shared how organic certification for farmland near the mines formed part of his approach to addressing environmental and regulatory challenges.</p><p>I found the logic behind this particularly interesting. Rather than assuming that the usual approach was the only possible one, Leo seemed to have identified what the requirements were and considered whether there was another way of satisfying them. I was quite surprised that it worked, although I am still not entirely sure how the organic certification addressed the environmental requirements in this instance.</p><p>Did Leo manage to work this out without the assistance of lawyers? I also wonder how much of getting an alternative solution accepted depends on the company’s name and reputation. If the same reasoning were accepted or rejected depending on who put it forward, I would find that rather unfair.</p></article>
+<article><h3>Manpower and resourcefulness</h3><p>Leo recalled a union-related restriction on employing miners above the age of 40. He described redeploying affected miners to nearby farming operations so that their expertise could still be drawn upon when specific situations arose.</p><p>I thought Leo’s approach was quite grounded, particularly in taking into account the workers’ experience and finding a way for them to remain employed. It made me wonder whether this is how management decisions are made more broadly, and how much consideration is given to an employee’s experience and circumstances when making such decisions.</p><p>Leo also shared how dogs were used to deter monkeys from stealing papayas on the farms and to deter theft at the mines.</p><figure aria-label="Illustrative redeployment of affected miners"><div class="step"><strong>Manpower constraint</strong><p>Age-related restriction on mining employment, as described during the session.</p></div><div aria-hidden="true" class="arrow">↓</div><div class="step"><strong>Alternative employment</strong><p>Redeploy affected workers to nearby farming operations so that their mining expertise can still be drawn upon when specific situations arise.</p></div></figure></article>
+<article><h3>Mining rehabilitation — turning a cost into an opportunity</h3><p>Leo explained that refilling a mining pit with soil would have cost approximately 6.1 million. But then, he observed, given the frequent heavy rainfall, he devised an alternative: repurposing the pit as a water collection reservoir, at a reported cost of 2 million. The collected water could then be sold to shipyards for cleaning purposes.</p>
+<figure aria-label="Reported costs of soil refill and repurposing a mining pit"><div class="diagram-grid two"><div class="diagram-cell"><h3>Conventional approach</h3><p>Refill the mining pit with soil.</p><p><strong>6.1 million</strong></p><div aria-hidden="true" class="allocation-bar"><span style="flex:1"></span></div></div><div class="diagram-cell"><h3>Alternative approach</h3><p>Convert the pit into a water collection reservoir.</p><p><strong>2 million</strong></p><div aria-hidden="true" class="allocation-bar"><span style="flex:1;max-width:33.3333%"></span></div></div></div><div class="note"><p><strong>Reported cost reduction: 4 million (approximately 67%).</strong> Potential additional revenue from selling collected water to shipyards.</p></div></figure>
+<figure aria-label="Creative reuse of a former mining pit"><div class="diagram-grid"><div class="diagram-cell"><h3>Existing liability</h3><svg aria-label="Empty mining pit" role="img" style="display:block;margin:8px 0" viewBox="0 0 200 95" width="100%"><path d="M5 27 H47 L73 77 H127 L153 27 H195" fill="none" stroke="#555" stroke-width="2"></path><path d="M5 27 L47 27 L73 77 L127 77 L153 27 L195 27 V93 H5Z" fill="#e6e6e6"></path><path d="M5 27 H47 L73 77 H127 L153 27 H195" fill="none" stroke="#555" stroke-width="2"></path></svg><p>Mining pit requiring rehabilitation.</p></div><div class="diagram-cell"><h3>Repurpose the pit</h3><svg aria-label="Rainwater collecting in mining pit" role="img" style="display:block;margin:8px 0" viewBox="0 0 200 95" width="100%"><path d="M5 27 L47 27 L73 77 L127 77 L153 27 L195 27 V93 H5Z" fill="#e6e6e6"></path><path d="M59 50 H141 L127 77 H73Z" fill="#aaa"></path><path d="M5 27 H47 L73 77 H127 L153 27 H195 M59 50 H141" fill="none" stroke="#555" stroke-width="2"></path><path d="M75 4 l-4 13 M102 4 l-4 13 M129 4 l-4 13" stroke="#777" stroke-linecap="round" stroke-width="2"></path></svg><p>Collect frequent rainfall in a reservoir.</p></div><div class="diagram-cell"><h3>Potential revenue</h3><svg aria-label="Water supplied to a shipyard" role="img" style="display:block;margin:8px 0" viewBox="0 0 200 95" width="100%"><path d="M22 66 H178 L160 82 H44Z" fill="#ddd" stroke="#555" stroke-width="2"></path><path d="M61 66 V43 H105 V66 M74 43 V29 H93 V43 M126 66 V52 H154 V66 M12 89 H188" fill="none" stroke="#555" stroke-width="2"></path><path d="M12 15 H42 V32 H56 M56 32 L49 27 M56 32 L49 37" fill="none" stroke="#777" stroke-width="2"></path></svg><p>Supply water for cleaning at shipyards.</p></div></div><figcaption>I found Leo’s resourcefulness particularly impressive. He saw an opportunity in something that would otherwise have been a considerable expense, making use of the natural environment while creating an additional source of revenue. It must be quite nice to have the resources to put these ideas into practice, though. Imagine being able to deploy a team of engineers to see if an idea of yours could actually work!</figcaption></figure></article>
+<article><h3>Creativity over historical precedents</h3><p>Leo emphasised that I should not limit my thinking to solutions that have already been used. Historical precedents can inform a decision, but they need not define the boundaries of what is possible.</p><p>Leo also encouraged me not to make excuses for myself by:</p><ol><li>Blaming myself.</li><li>Blaming others.</li><li>Assuming that scholars are inherently smarter than me.</li></ol><div class="note"><h3>Key takeaway</h3><p>Rather than allowing a constraint or comparison with others to stop me from thinking further, I should consider what resources are available, question existing assumptions and explore alternative solutions.</p></div></article>
+<div class="note"><h3>My reflection</h3><p>I particularly enjoyed hearing about Leo’s experiences in the mining industry. I found the examples involving the dogs and the papayas rather endearing. I had never quite considered how creativity, something I have often associated with art and design (idealistic), could have such practical applications in an industry like mining. What struck me even more was how one man’s creativity could make such a tangible difference to an entire operation, addressing real problems and even creating new commercial opportunities. Though I am curious about how the negotiaions are actually made. How the shipyard owners are convinced. How the policy makers are appeased. How does one find the hidden touchpoints. All these backend things are so very interesting!</p></div>
+</section>
+<section id="economy"><h2>14. My reflection — competition and the global economy</h2>
+<p>From our discussion, I understood Leo’s advice to be grounded in the realities of a competitive market. I agree that competition is something we have to navigate in the present economic environment. However, I found myself wondering whether there could be a different way of organising the economy. What if we were to look at the global economy as one large business, with countries and communities working towards shared objectives rather than viewing one another solely as competitors?</p>
+<p>I wondered whether some of the management principles we discussed could be applied on a global scale. Could better record-keeping help us understand where resources are available and where they are needed? Could greater emphasis on science and technology help bring essential resources and infrastructure to poorer districts, while developing their own productive capabilities? (Given how abundant information is?)</p>
+<figure aria-label="Applying the three management processes to the global economy"><div class="diagram-grid"><div class="diagram-cell"><h3>Cost management</h3><p>Keep accurate records of resources, needs and expenditure. Improve the allocation of essential goods and infrastructure.</p></div><div class="diagram-cell"><h3>Work process management</h3><p>Prioritise meeting essential human needs before optimising the efficiency of delivery. Use science and technology to reduce scarcity.</p></div><div class="diagram-cell"><h3>Management process</h3><p>Establish transparent policies, accountability, fair enforcement and incentives for cooperation.</p></div></div><figcaption>My own thought experiment, inspired by the three management processes discussed during the session.</figcaption></figure>
+<p>Given how inexpensive it can be to distribute information digitally, I also wondered whether education, professional training and licensing could be made at the lowest cost possible (cutting out prestige factors where unnecessary; eg. say you calculate a shortage of accountants, you use prestige factors only to direct labour into those services and nothing more). With the cost of assessment and practical training matching as close to market demands as possible; to enable stronger productivity. (This can only succeed with attentive educational policies)</p>
+<p>I imagine something closer to a global social safety net than a single global welfare state. Perhaps information, education and marketing could also help foster a culture that values cooperation and discourages exploitation. I recognise that strong enforcement and social norms would need safeguards against abuse of authority and the suppression of legitimate disagreement.</p>
+<p>I also wonder what role legislation could play in shaping incentives and the consequences of not being competitive. At the same time, I suppose our attitudes towards employment at the ground level would have to change too.</p>
+<p>From what I have been told, people working in recruitment may have little incentive to look beyond historical precedents and algorithmically encoded selection grids like gaps in a résumé and state sanctioned metrics. I wonder how much of this has to do with the incentives and expectations placed on them in their own jobs. I find it rather frightening that we seem to be encouraged to see one another as competition when global production growth can only happen through global cooperation.</p>
+<p>I suppose what I am really wondering is whether competition needs to be so closely tied to one's ability to meet basic needs. Is there a way to retain the benefits of competition and individual initiative, while making cooperation more rewarding and ensuring that fewer people are left behind?</p>
+<p class="meta">These are my own questions arising from our discussion, rather than proposals or views I am attributing to Leo.</p></section>
+<section id="homework"><h2>15. Homework from the 07/12/2026 session</h2>
+<article><h3>01. Update my résumé responses</h3><p>Expand upon each point in my résumé, explaining the experiences, skills, strengths and achievements I have listed. I should be able to articulate each point in greater depth and support it with concrete examples.</p></article>
+<article><h3>02. Research suitable career roles and growth industries</h3><p>Research the roles Leo identified as potentially suitable for my current skill set, and explore how these roles relate to the growth industries discussed during the session.</p><h3>Career roles and departments to explore</h3><ol><li>Strategic planning departments</li><li>Corporate strategy</li><li>Compliance management / compliance departments</li><li>Public policy departments / public policy leads</li><li>Government relations / public affairs managers</li></ol><h3>Growth industries to explore</h3><ul><li>Semiconductors</li><li>Health services</li><li>Social services</li><li>Information technology (IT)</li><li>Hospitality</li><li>Construction</li></ul><p>For each potential role, I intend to research its responsibilities, day-to-day work, performance expectations, training and entry pathways, and how it relates to my strengths and RIASEC profile.</p><p><a href="https://jobsandskills.swda.gov.sg/frameworks/sector-information" target="_blank" rel="noopener noreferrer">Skills Framework — sector information</a></p></article>
+</section>
+<section id="closing"><h2>Closing reflection</h2><p>I appreciated the opportunity to learn from your experiences across different industries. In particular, our discussion helped me see how creativity, accountability and sound commercial judgement can be applied beyond the fields I am familiar with. Thank you again for your time and guidance.</p></section><footer><span class="meta">VCA · 7/12/2026</span><a href="#top">Back to top</a></footer>
+</main>
+<script>globalThis.__codexVisualizationInitialGlobals={"statePersistence":"none","stateModelContext":"none","visualizationStyleVariables":{"--accent":"rgb(232, 243, 254)","--accent-foreground":"rgb(44, 103, 197)","--background":"rgb(252, 252, 252)","--border":"rgba(0, 0, 0, 0.1)","--border-strong":"rgba(0, 0, 0, 0.15)","--card":"color-mix(in oklab, rgb(13, 13, 13) 5%, transparent)","--card-foreground":"rgb(13, 13, 13)","--corner-shape":"round","--control-spacing":"12px","--cursor-interaction":"pointer","--destructive":"rgb(146, 59, 15)","--font-mono":"ui-monospace, SFMono-Regular, \"SF Mono\", menlo, consolas, \"Liberation Mono\", monospace","--font-sans":"-apple-system-body, ui-sans-serif, -apple-system, system-ui, \"Segoe UI\", Helvetica, \"Apple Color Emoji\", Arial, sans-serif, \"Segoe UI Emoji\", \"Segoe UI Symbol\"","--font-size-base":"16px","--font-weight-normal":"400","--foreground":"rgb(13, 13, 13)","--input":"rgba(0, 0, 0, 0.15)","--muted":"color-mix(in srgb, rgb(13, 13, 13) 10%, transparent)","--muted-foreground":"rgb(143, 143, 143)","--popover":"rgb(255, 255, 255)","--popover-foreground":"rgb(13, 13, 13)","--primary":"rgb(44, 103, 197)","--primary-foreground":"rgb(255, 255, 255)","--radius":"8px","--radius-2xl":"16px","--radius-lg":"8px","--radius-md":"6px","--radius-sm":"4px","--ring":"rgb(1, 105, 204)","--secondary":"rgb(243, 243, 243)","--secondary-foreground":"rgb(13, 13, 13)","--blue":"rgb(2, 133, 255)","--orange":"rgb(251, 106, 34)","--green":"rgb(4, 184, 76)","--red":"rgb(250, 66, 62)","--purple":"rgb(146, 79, 247)","--yellow":"rgb(255, 195, 0)","--visualize-paint-gutter":"0px","--viz-series-1":"rgb(44, 103, 197)","--viz-series-2":"#f2893c","--viz-series-3":"#5ec978","--viz-series-4":"#ea77b0","--viz-series-5":"#9a7aeb","--viz-series-6":"#3db9b0"},"visualizationTheme":"light"};</script>
+<style id="codex-visualization-host-theme">
+:root {}
+</style>
+<script>
+(() => {
+  // Host colors are defaults; later authored styles can give the same names
+  // their own meaning (for example, --muted as a chart's label color).
+  const hostStyles = document.getElementById("codex-visualization-host-theme");
+  const hostStyle = hostStyles.sheet.cssRules[0].style;
+  // Typography, geometry and interaction cursors still follow the host.
+  const styleForProperty = (property) =>
+    /^--(?:font-|radius|corner-shape$|control-spacing$|cursor-interaction$|icon-size$|page-content-inline-inset$|page-header-clearance$|text-page-body$|visualize-paint-gutter$)/.test(property)
+      ? document.documentElement.style
+      : hostStyle;
+  const initialGlobals =
+    globalThis.__codexVisualizationInitialGlobals ?? globalThis.openai;
+  delete globalThis.__codexVisualizationInitialGlobals;
+  if (initialGlobals?.statePersistence != null) {
+    globalThis.openai ??= {};
+    globalThis.openai.statePersistence = initialGlobals.statePersistence;
+    globalThis.openai.stateModelContext = initialGlobals.stateModelContext ?? "none";
+  }
+  if (!false) {
+    return;
+  }
+  let appliedProperties = [];
+  const applyHostStyleVariables = (styleVariables) => {
+    if (styleVariables == null || typeof styleVariables !== "object") {
+      return;
+    }
+    document.documentElement.toggleAttribute(
+      "data-visualize-page-inline-inset", typeof styleVariables["--page-content-inline-inset"] === "string",
+    );
+    document.documentElement.toggleAttribute(
+      "data-visualize-page-header", typeof styleVariables["--page-header-clearance"] === "string",
+    );
+    document.documentElement.toggleAttribute(
+      "data-visualize-live", typeof styleVariables["--font-line-height-base"] === "string",
+    );
+    for (const property of appliedProperties) {
+      styleForProperty(property).removeProperty(property);
+    }
+    appliedProperties = [];
+    for (const [property, value] of Object.entries(styleVariables)) {
+      if (property.startsWith("--") && typeof value === "string") {
+        styleForProperty(property).setProperty(property, value);
+        appliedProperties.push(property);
+      }
+    }
+  };
+
+  const syncHostStyles = (globals) => {
+    applyHostStyleVariables(globals?.visualizationStyleVariables);
+    if (globals?.visualizationTheme != null) {
+      hostStyles.dataset.visualizationTheme = globals.visualizationTheme;
+    }
+    const sandboxDocument = globalThis.frameElement?.ownerDocument;
+    if (sandboxDocument != null && globals?.visualizationTheme != null) {
+      let colorSchemeMeta = sandboxDocument.querySelector(
+        'meta[name="color-scheme"]',
+      );
+      if (colorSchemeMeta == null) {
+        colorSchemeMeta = sandboxDocument.createElement("meta");
+        colorSchemeMeta.name = "color-scheme";
+        sandboxDocument.head.appendChild(colorSchemeMeta);
+      }
+      colorSchemeMeta.content = globals.visualizationTheme;
+      sandboxDocument.documentElement.style.colorScheme =
+        globals.visualizationTheme;
+      // Paint the host surface behind transparent saved visualization documents.
+      sandboxDocument.documentElement.style.backgroundColor =
+        hostStyle.getPropertyValue("--background");
+    }
+  };
+
+  syncHostStyles(initialGlobals);
+  globalThis.addEventListener("openai:set_globals", (event) => {
+    syncHostStyles(event.detail?.globals);
+  });
+})();
+</script>
+
+
+
+
+<script>
+(() => {
+  const reportEnvironmentError = (value) => {
+    const error = value instanceof Error ? value : new Error(String(value));
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_error__",
+        {
+          message: error.message,
+          name: error.name,
+          stack: error.stack,
+        },
+      )
+      .catch(() => {});
+  };
+  const scriptSourceForRepair = (source) => {
+    if (!source) { return ""; }
+    try {
+      const base = new globalThis.URL("https://visualization.invalid/");
+      const url = new globalThis.URL(source, base);
+      if (url.protocol !== "http:" && url.protocol !== "https:") {
+        return url.protocol;
+      }
+      url.username = "";
+      url.password = "";
+      url.search = "";
+      url.hash = "";
+      if (url.origin === base.origin && !source.startsWith("//")) {
+        return url.pathname;
+      }
+      return url.href;
+    } catch {
+      return "";
+    }
+  };
+
+  globalThis.addEventListener("error", (event) => {
+    if (event.target?.localName === "script") {
+      // A script's own onerror may render a fallback or load an alternative.
+      // Let that handler run; failures it throws still reach the global error path.
+      const handlesError = typeof event.target.onerror === "function";
+      globalThis.queueMicrotask(() => {
+        if (!handlesError && !event.defaultPrevented) {
+          const source = scriptSourceForRepair(
+            event.target.getAttribute("src")?.trim().slice(0, 2048),
+          );
+          const error = new Error(source
+            ? "Visualization script could not be loaded: " + source
+            : "Visualization script could not be loaded");
+          error.name = "VisualizationScriptLoadError";
+          reportEnvironmentError(error);
+        }
+      });
+    } else if (event.target === globalThis) {
+      // The browser defers resize notifications to another frame; no script threw.
+      if (event.error == null && (
+        event.message === "ResizeObserver loop completed with undelivered notifications." ||
+        event.message === "ResizeObserver loop limit exceeded"
+      )) {
+        return;
+      }
+      reportEnvironmentError(event.error ?? event.message);
+    }
+  }, true);
+  globalThis.addEventListener("unhandledrejection", (event) => {
+    reportEnvironmentError(event.reason);
+  });
+})();
+</script>
+<script id="codex-visualization-variants">
+(() => {
+  let previousSnapshot = "[]";
+  let roots = [];
+  const report = () => {
+    roots = Array.from(
+      document.querySelectorAll(".viz-carousel[data-active-variant]"),
+    ).slice(0, 32);
+    const selectedVariants = roots.flatMap((root, carousel) => {
+      const variant = root.dataset.activeVariant;
+      const label = root.getAttribute("aria-label")?.slice(0, 256);
+      return variant ? [{
+        carousel,
+        ...(label == null ? {} : { label }),
+        variant: variant.slice(0, 256),
+      }] : [];
+    });
+    const snapshot = JSON.stringify(selectedVariants);
+    if (snapshot !== previousSnapshot) {
+      previousSnapshot = snapshot;
+      void globalThis.openai.callTool("__codex_visualization_annotations__", {
+        type: "variants",
+        selectedVariants,
+      }).catch(() => {});
+    }
+  };
+  const observer = new MutationObserver((records) => {
+    if (records.some((record) => record.type === "attributes") || roots.some((root) => !root.isConnected)) {
+      report();
+    }
+  });
+  observer.observe(document, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["data-active-variant"],
+  });
+  report();
+  globalThis.addEventListener("pagehide", () => observer.disconnect(), { once: true });
+})();
+</script>
+<script>
+(() => {
+  const selectorInRoot = (target, root) => {
+    const parts = [];
+    for (let element = target; element != null && parts.length < 64; element = element.parentElement) {
+      const id = element.id && globalThis.CSS?.escape?.(element.id);
+      if (id && id.length <= 256) {
+        const selector = ["#" + id, ...parts].join(" > ");
+        const matches = root.querySelectorAll(selector);
+        if (matches.length === 1 && matches[0] === target) {
+          return selector;
+        }
+      }
+      let index = 1;
+      for (let sibling = element.previousElementSibling; sibling != null; sibling = sibling.previousElementSibling) {
+        if (sibling.localName === element.localName) { index += 1; }
+      }
+      const tag = globalThis.CSS?.escape?.(element.localName) ?? element.localName;
+      parts.unshift(tag + ":nth-of-type(" + index + ")");
+      if (parts.join(" > ").length > 1024) { return null; }
+      if (element.parentElement == null) {
+        const selector = parts.join(" > ");
+        const matches = root.querySelectorAll(selector);
+        return matches.length === 1 && matches[0] === target ? selector : null;
+      }
+    }
+    return null;
+  };
+  const describeTarget = (element) => {
+    if (element == null || !element.isConnected) { return undefined; }
+    const tagName = element.localName.toLowerCase();
+    if (!/^[a-z][a-z0-9-]{0,63}$/.test(tagName)) { return undefined; }
+    const parts = [];
+    let current = element;
+    for (let depth = 0; depth < 16; depth += 1) {
+      const root = current.getRootNode();
+      const selector = selectorInRoot(current, root);
+      if (selector == null) { return undefined; }
+      parts.unshift(selector);
+      if (root === document) {
+        const selector = parts.length === 1 ? parts[0] : "shadow:" + parts.join(">>>");
+        if (selector.length > 1024) { return undefined; }
+        const label = (element.getAttribute("aria-label") || element.getAttribute("title") || "")
+          .replace(/[\u0000-\u001f\u007f-\u009f\u061c\u200e\u200f\u2028-\u202e\u2066-\u2069]/gu, " ")
+          .replace(/\s+/g, " ").trim().slice(0, 160);
+        return { selector, tagName, ...(label ? { label } : {}) };
+      }
+      if (!(root instanceof ShadowRoot) || root.mode !== "open") { return undefined; }
+      current = root.host;
+    }
+    return undefined;
+  };
+  let previousSnapshot = JSON.stringify({ isHovering: false });
+  const reportHover = (event, isHovering, isTouch = false, target) => {
+    const report = isTouch
+      ? { isHovering: false, pointerType: "touch" }
+      : { isHovering, ...(isHovering && target != null ? { target } : {}) };
+    const snapshot = JSON.stringify(report);
+    if (snapshot === previousSnapshot) {
+      return;
+    }
+    previousSnapshot = snapshot;
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_hover__",
+        { ...report, eventTime: globalThis.performance.timeOrigin + event.timeStamp },
+      )
+      .catch(() => {});
+  };
+
+  let hoveredElement;
+  let isTouchHover = false;
+  let latestHover = null;
+  let latestResetTime = 0;
+  const handlePointerHover = (event) => {
+    const isTouch = event.pointerType === "touch";
+    const element = isTouch ? undefined : event.composedPath().find((element) => element instanceof Element);
+    latestHover = { event, element, isTouch };
+    if (event.type === "pointermove" && element === hoveredElement && isTouch === isTouchHover) {
+      return;
+    }
+    hoveredElement = element;
+    isTouchHover = isTouch;
+    reportHover(event, !isTouch, isTouch, isTouch ? undefined : describeTarget(element));
+  };
+  const clearHover = (event) => {
+    hoveredElement = undefined;
+    isTouchHover = false;
+    latestHover = null;
+    reportHover(event, false);
+  };
+  globalThis.addEventListener("openai:set_globals", (event) => {
+    const resetTime = event.detail?.globals?.visualizationHoverReset;
+    if (typeof resetTime !== "number" || !Number.isFinite(resetTime) || resetTime <= latestResetTime) {
+      return;
+    }
+    latestResetTime = resetTime;
+    const latest = latestHover;
+    hoveredElement = undefined;
+    isTouchHover = false;
+    latestHover = null;
+    previousSnapshot = JSON.stringify({ isHovering: false });
+    // A host-observed exit can arrive after the pointer has already reentered.
+    if (latest != null && globalThis.performance.timeOrigin + latest.event.timeStamp > resetTime) {
+      latestHover = latest;
+      hoveredElement = latest.element;
+      isTouchHover = latest.isTouch;
+      reportHover(latest.event, !latest.isTouch, latest.isTouch,
+        latest.isTouch ? undefined : describeTarget(latest.element));
+    }
+  });
+  globalThis.addEventListener("pointerover", handlePointerHover, { capture: true });
+  // Moves between descendants in one shadow root do not emit pointerover outside
+  // that root. The identity guard avoids selector work while a target is unchanged.
+  globalThis.addEventListener("pointermove", handlePointerHover, { capture: true });
+  globalThis.addEventListener(
+    "pointerout",
+    (event) => {
+      if (event.pointerType !== "touch" && event.relatedTarget == null) {
+        clearHover(event);
+      }
+    },
+    { capture: true },
+  );
+  globalThis.addEventListener("pagehide", clearHover);
+})();
+</script>
+<script>
+(() => {
+  const report = (tool, args) => void globalThis.openai.callTool(tool, args).catch(() => {});
+  const reportInput = (method) => report("__codex_inline_visualization_input__", { method });
+  globalThis.addEventListener("pointerdown", () => reportInput("pointer"), { capture: true });
+  globalThis.addEventListener("keydown", (event) => {
+    if (!event.isComposing && event.key !== "Shift" && !event.altKey && !event.ctrlKey && !event.metaKey) {
+      reportInput(["Tab","ArrowLeft","ArrowRight","ArrowUp","ArrowDown"].includes(event.key) ? "keyboard-navigation" : "keyboard");
+    }
+  }, { capture: true });
+
+  const bubbledClicks = new WeakSet();
+  const interactiveSelector = [
+    "button", "input", "select", "textarea", "label", "summary", "a[href]",
+    "audio[controls]", "video[controls]", "[onclick]", "[data-visualization-interactive]",
+    '[contenteditable]:not([contenteditable="false"])',
+    ...[
+      "button", "checkbox", "combobox", "gridcell", "link", "listbox",
+      "menuitem", "menuitemcheckbox", "menuitemradio", "option", "radio",
+      "scrollbar", "searchbox", "slider", "spinbutton", "switch", "tab",
+      "textbox", "treeitem",
+    ].map((role) => '[role~="' + role + '"]'),
+  ].join(",");
+
+  globalThis.addEventListener("click", (event) => bubbledClicks.add(event));
+  globalThis.addEventListener("click", (event) => {
+    // Capture the path before a control can remove itself. Custom delegated
+    // controls can opt in with data-visualization-interactive.
+    const elements = event.composedPath().filter((target) => target instanceof Element);
+    const control = elements.find((element) => element.matches(interactiveSelector));
+    const widgetControl = event.isTrusted && control != null &&
+      !control.matches('img, [role~="img"]') &&
+      !elements.some((element) => element.matches('a[href], [role~="link"]'));
+    const isInteractiveTarget = control != null || elements.some((element) =>
+      element.hasAttribute("tabindex") && element.tabIndex >= 0) ||
+      (elements[0] != null && getComputedStyle(elements[0]).cursor === "pointer");
+    // Picking a Design target cancels native focus and can leave Escape in the wrapper.
+    if (event.isTrusted && event.button === 0 && globalThis.openai?.visualizationAnnotation?.active &&
+      globalThis.frameElement?.ownerDocument.hasFocus() && !document.hasFocus()) {
+      globalThis.focus();
+    }
+    // Use a task, not a microtask: native dispatch can run microtasks between
+    // listeners. Propagation flags are reset when dispatch finishes:
+    // https://dom.spec.whatwg.org/#concept-event-dispatch
+    globalThis.setTimeout(() => report("__codex_inline_visualization_click__", {
+      ...(widgetControl ? {widgetControl: true} : {}),
+      isInteractive: isInteractiveTarget || event.defaultPrevented ||
+        (event.bubbles && !bubbledClicks.has(event)),
+    }), 0);
+  }, { capture: true });
+})();
+</script>
+<script>
+(() => {
+  const handlesArrows = (element) => element.matches('input, textarea, select, [role="slider"], [role="spinbutton"], [role="combobox"], [role="listbox"], [role="grid"], [role="tree"], [role="tablist"], [role="menu"]') ||
+    (element.scrollWidth > element.clientWidth && ["auto", "scroll"].includes(globalThis.getComputedStyle(element).overflowX));
+  globalThis.addEventListener("keydown", (event) => {
+    if (event.isComposing || event.altKey || event.ctrlKey || event.metaKey ||
+      event.shiftKey || !["ArrowLeft", "ArrowRight", "Escape"].includes(event.key)) {
+      return;
+    }
+    const elements = event.composedPath().filter((node) => node instanceof HTMLElement);
+    if (event.key !== "Escape" && (globalThis.openai?.displayMode !== "fullscreen" ||
+      elements[0]?.matches(":read-write") || elements.some(handlesArrows))) { return; }
+    // Let the widget handle the key before forwarding it across the sandbox.
+    globalThis.setTimeout(() => {
+      if (!event.defaultPrevented && globalThis.openai?.displayMode === "fullscreen") {
+        void globalThis.openai.callTool("__codex_inline_visualization_preview_key__", {
+          key: event.key,
+        }).catch(() => {});
+      }
+    }, 0);
+  });
+})();
+</script>
+
+
+
+
+
+
+
+
+<script>
+(() => {
+  const contentRange = document.createRange();
+  let waitingForStreamRoot = false ? document.querySelector("main") : null;
+  const markStreamReady = () => {
+    waitingForStreamRoot = null;
+    globalThis.removeEventListener("openai:set_globals", onStreamGlobals);
+    void globalThis.openai.callTool("__codex_inline_visualization_ready__", {}).catch(() => {});
+  };
+  const onStreamGlobals = (event) => {
+    const update = event.detail?.globals?.__appBlockStream;
+    if (update?.isFinal) {
+      markStreamReady();
+    } else if (update != null) {
+      scheduleHeightReport();
+    }
+  };
+  const measureChild = (child, bodyStyle) => {
+    const rect = child.getBoundingClientRect();
+    // Child margins can collapse above the root without adding to its height.
+    // The host adds body padding separately.
+    return Math.max(child.scrollHeight, rect.height) + Math.max(
+      0,
+      rect.top - document.body.getBoundingClientRect().top - parseFloat(bodyStyle.paddingTop),
+    );
+  };
+  let previousMeasurement = null;
+  let lastReportedHeight;
+  let heightReportTimer = null;
+  const reportHeight = () => {
+    const bodyChildren = Array.from(document.body.children).filter(
+      (element) =>
+        element.tagName !== "SCRIPT" &&
+        element.tagName !== "STYLE" &&
+        element.getAttribute("role") !== "tooltip",
+    );
+    const bodyStyle = globalThis.getComputedStyle(document.body);
+    const viewportWidth = globalThis.innerWidth;
+    const gutter = 2 * parseFloat(bodyStyle.getPropertyValue("--visualize-paint-gutter"));
+    // Follow the host inset even when the guest adds its own body padding.
+    const pageInset = parseFloat(bodyStyle.getPropertyValue("--page-content-inline-inset"));
+    const inlinePadding = Number.isFinite(pageInset) ? 2 * pageInset : gutter;
+    const contentWidth = Math.max(0, Math.round(viewportWidth - (
+      Number.isFinite(inlinePadding) ? inlinePadding : parseFloat(bodyStyle.paddingLeft) + parseFloat(bodyStyle.paddingRight)
+    )));
+    let contentHeight;
+    if (bodyChildren.length === 0) {
+      contentRange.selectNodeContents(document.body);
+      contentHeight = contentRange.getBoundingClientRect().height;
+    } else if (bodyChildren.length === 1) {
+      contentHeight = measureChild(bodyChildren[0], bodyStyle);
+    } else {
+      const bodyTop = document.body.getBoundingClientRect().top;
+      contentHeight = Math.max(
+        ...bodyChildren.map(
+          (bodyChild) => bodyChild.getBoundingClientRect().bottom - bodyTop,
+        ),
+      );
+    }
+    // A short first line is drawable before the chart is tall enough for a graphical preview.
+    // Check before deduplicating height: text can arrive inside a fixed-height empty box.
+    if (waitingForStreamRoot != null && contentWidth > 0 && (
+      contentHeight >= 32 ||
+      (contentHeight > 0 && waitingForStreamRoot.innerText.trim() !== "")
+    )) {
+      markStreamReady();
+    }
+    const viewportHeight = globalThis.innerHeight;
+    const previous = previousMeasurement;
+    const sameWidth = viewportWidth === previous?.viewportWidth && contentWidth === previous.contentWidth;
+    // At fractional zoom, innerHeight and CSS heights can round a pixel apart.
+    const matchesViewport = (height) => Math.abs(height - viewportHeight) <= 1;
+    const root = bodyChildren.length === 1 ? bodyChildren[0] : null;
+    const minimum = root && parseFloat(globalThis.getComputedStyle(root).minHeight);
+    let initialMinimum = matchesViewport(minimum) ? minimum : null;
+    let tracksViewportHeight = false;
+    if (
+      lastReportedHeight > 0 &&
+      initialMinimum != null &&
+      root === previous?.root &&
+      previous.initialMinimum != null
+    ) {
+      // Keep the same minimum while waiting for the host to resize the frame
+      // and when it acknowledges our height with the paint gutter added.
+      if (gutter > 0 && (
+        viewportHeight === previous.viewportHeight ||
+        matchesViewport(Math.ceil(lastReportedHeight) + gutter)
+      )) {
+        initialMinimum = previous.initialMinimum;
+        // A width-based minimum can match the viewport during a drag. Wait
+        // for a height-only resize before treating the match as feedback.
+        tracksViewportHeight = previous.tracksViewportHeight ||
+          (sameWidth && !matchesViewport(previous.viewportHeight));
+      }
+    }
+    previousMeasurement = {
+      contentHeight, contentWidth, viewportHeight, viewportWidth, root, initialMinimum, tracksViewportHeight,
+    };
+
+    // Measure wrapped content at the original minimum. Also correct any
+    // growth reported before the first height-only resize.
+    if (tracksViewportHeight && !matchesViewport(initialMinimum) && matchesViewport(contentHeight)) {
+      if (sameWidth && (previous.tracksViewportHeight || previous.viewportHeight === initialMinimum)) {
+        return;
+      }
+      const authoredStyle = root.getAttribute("style");
+      root.setAttribute("style", root.style.cssText + " min-height: " + initialMinimum + "px !important;");
+      try {
+        contentHeight = measureChild(root, bodyStyle);
+      } finally {
+        if (authoredStyle == null) {
+          root.removeAttribute("style");
+        } else {
+          root.setAttribute("style", authoredStyle);
+        }
+      }
+      if (sameWidth && contentHeight === lastReportedHeight) {
+        return;
+      }
+    } else if (
+      sameWidth &&
+      contentHeight - previous.contentHeight === viewportHeight - previous.viewportHeight
+    ) {
+      return;
+    }
+    lastReportedHeight = contentHeight;
+    void globalThis.openai
+      .callTool(
+        "__codex_inline_visualization_height__",
+        { height: contentHeight, width: contentWidth },
+      )
+      .catch(() => {});
+  };
+  const scheduleHeightReport = () => {
+    if (heightReportTimer != null) {
+      return;
+    }
+    // Offscreen frames can suspend animation callbacks while their content loads.
+    heightReportTimer = globalThis.setTimeout(() => {
+      heightReportTimer = null;
+      reportHeight();
+    }, 0);
+  };
+
+  const resizeObserver = new ResizeObserver(scheduleHeightReport);
+  const observeBodyChildren = () => {
+    for (const element of document.body.children) {
+      resizeObserver.observe(element);
+    }
+  };
+  resizeObserver.observe(document.body);
+  observeBodyChildren();
+  new MutationObserver(() => {
+    observeBodyChildren();
+    scheduleHeightReport();
+  }).observe(document.body, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ["style", "class", "height", "width"],
+  });
+  globalThis.addEventListener("resize", scheduleHeightReport);
+  if (waitingForStreamRoot != null) {
+    globalThis.addEventListener("openai:set_globals", onStreamGlobals);
+    if (globalThis.openai?.__appBlockStream?.isFinal) {
+      markStreamReady();
+    }
+  }
+  reportHeight();
+})();
+</script>
+<style>
+html, body {
+  scrollbar-width: none !important;
+  
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none !important; }
+</style>
+
+</body></html>
